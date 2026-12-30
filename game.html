@@ -1,6 +1,6 @@
 
 <!doctype html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -17,7 +17,7 @@ header{height:62px;border-bottom:1px solid var(--line);display:flex;align-items:
 .back:hover{border-color:#555}
 main{width:min(1500px,calc(100% - 24px));margin:18px auto 30px}
 h1{font-size:clamp(19px,2vw,25px);margin:0 0 13px;letter-spacing:-.03em}
-.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0, min(100%, 1100px)) minmax(0,1fr);gap:14px;align-items:stretch}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,min(100%,1100px)) minmax(0,1fr);gap:14px;align-items:stretch}
 .ad{min-height:500px;border:1px dashed #303038;border-radius:14px;background:#09090b;display:flex;align-items:center;justify-content:center;color:#666671;font-size:11px;letter-spacing:.12em;text-align:center;padding:10px}
 .game-shell{min-width:0;border:1px solid #292930;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 18px 65px #000}
 .game-head{height:42px;padding:0 13px;display:flex;align-items:center;justify-content:space-between;background:#101014;border-bottom:1px solid #24242a}
@@ -47,7 +47,7 @@ iframe{height:72vh;min-height:440px}
 <header>
 <div class="top">
 <a class="brand" href="./">NUGGHET STUDIO</a>
-<a class="back" href="./">← Voltar ao início</a>
+<a class="back" href="./">← Back to Home</a>
 </div>
 </header>
 
@@ -55,34 +55,31 @@ iframe{height:72vh;min-height:440px}
 <h1>Brain Trainer: AI Clicker</h1>
 
 <div class="layout">
-
-<aside class="ad left" aria-label="Espaço publicitário">
-ESPAÇO PARA ANÚNCIO
+<aside class="ad left" aria-label="Advertisement">
+ADVERTISEMENT
 </aside>
 
 <section class="game-shell">
 <div class="game-head">
 <strong>Brain Trainer: AI Clicker</strong>
-<span>JOGUE NO NAVEGADOR</span>
+<span>PLAY IN YOUR BROWSER</span>
 </div>
 
 <iframe
-src="nugghet_studio_site/game/index.html"
+src="./nugghet_studio_site/game/index.html"
 title="Brain Trainer: AI Clicker"
 allow="autoplay; fullscreen; gamepad"
 allowfullscreen>
 </iframe>
 </section>
 
-<aside class="ad right" aria-label="Espaço publicitário">
-ESPAÇO PARA ANÚNCIO
+<aside class="ad right" aria-label="Advertisement">
+ADVERTISEMENT
 </aside>
-
 </div>
 
 <p class="note">
-O jogo é executado diretamente nesta página.
-Em telas menores, o espaço publicitário é movido para baixo do jogo.
+The game runs directly on this page. On smaller screens, the advertising space moves below the game.
 </p>
 </main>
 </body>

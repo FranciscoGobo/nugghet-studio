@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050505">
+<title>Brain Trainer: AI Clicker — Nugghet Studio</title>
+<style>
+:root{color-scheme:dark;--bg:#050505;--panel:#101014;--line:#25252c;--muted:#9696a0;--accent:#66f0bd}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f7f7fa;font:14px/1.4 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+header{height:62px;border-bottom:1px solid var(--line);display:flex;align-items:center}
+.top{width:min(1500px,calc(100% - 24px));margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-weight:850;letter-spacing:.08em;font-size:13px}.back{color:#c7c7ce;text-decoration:none;border:1px solid var(--line);padding:8px 12px;border-radius:9px}.back:hover{border-color:#555}
+main{width:min(1500px,calc(100% - 24px));margin:18px auto 30px}
+h1{font-size:clamp(19px,2vw,25px);margin:0 0 13px;letter-spacing:-.03em}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0, min(100%, 1100px)) minmax(0,1fr);gap:14px;align-items:stretch}
+.ad{min-height:500px;border:1px dashed #303038;border-radius:14px;background:#09090b;display:flex;align-items:center;justify-content:center;color:#666671;font-size:11px;letter-spacing:.12em;text-align:center;padding:10px}
+.game-shell{min-width:0;border:1px solid #292930;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 18px 65px #000}
+.game-head{height:42px;padding:0 13px;display:flex;align-items:center;justify-content:space-between;background:#101014;border-bottom:1px solid #24242a}
+.game-head strong{font-size:12px}.game-head span{font-size:11px;color:#8e8e98}
+iframe{display:block;width:100%;height:min(74vh,780px);min-height:500px;border:0;background:#000}
+.note{color:#777780;font-size:12px;margin:12px 2px 0}
+@media(max-width:900px){.layout{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}.ad.right{display:none}.ad.left{min-height:300px}}
+@media(max-width:650px){main{width:100%;margin:12px 0 24px}h1{padding:0 12px}.layout{display:flex;flex-direction:column;gap:10px}.game-shell{border-left:0;border-right:0;border-radius:0}.ad{min-height:90px;margin:0 12px;order:2}.ad.left{display:flex}.ad.right{display:none}iframe{height:72vh;min-height:440px}.game-head{padding:0 12px}}
+</style>
+</head>
+<body>
+<header><div class="top"><a class="brand" href="./">NUGGHET STUDIO</a><a class="back" href="./">← Voltar ao início</a></div></header>
+<main>
+<h1>Brain Trainer: AI Clicker</h1>
+<div class="layout">
+<aside class="ad left" aria-label="Espaço publicitário">ESPAÇO PARA ANÚNCIO</aside>
+<section class="game-shell">
+<div class="game-head"><strong>Brain Trainer: AI Clicker</strong><span>JOGUE NO NAVEGADOR</span></div>
+<iframe src="game/index.html" title="Brain Trainer: AI Clicker" allow="autoplay; fullscreen; gamepad" allowfullscreen></iframe>
+</section>
+<aside class="ad right" aria-label="Espaço publicitário">ESPAÇO PARA ANÚNCIO</aside>
+</div>
+<p class="note">O jogo é executado diretamente nesta página. Em telas menores, o espaço publicitário é movido para baixo do jogo.</p>
+</main>
+</body></html>

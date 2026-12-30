@@ -1,0 +1,23 @@
+NUGGHET STUDIO — COMO PUBLICAR
+
+Arquivos:
+- index.html: página inicial do Nugghet Studio.
+- game.html: página de jogo, com espaços reservados para anúncios laterais.
+- game/index.html: seu jogo original, preservado.
+
+PUBLICAR GRATUITAMENTE COM GITHUB PAGES
+1. Entre em https://github.com e crie uma conta (com ajuda de um responsável, se necessário).
+2. Crie um repositório público chamado nugghet-studio.
+3. Envie TODOS os arquivos e pastas deste pacote, mantendo a estrutura.
+4. Abra Settings > Pages.
+5. Em Build and deployment, selecione Deploy from a branch.
+6. Escolha a branch main e a pasta /(root), e salve.
+7. Aguarde a publicação. O GitHub mostrará o endereço do site na mesma página.
+
+ANÚNCIOS
+Os blocos laterais são apenas espaços reservados visuais; nenhum anúncio está ativo.
+Para exibir anúncios reais, será necessário um serviço de anúncios, aprovação do site e inserir o código fornecido pelo serviço. Não cole códigos de anúncios aleatórios.
+Contas de monetização do Google AdSense exigem titular com 18 anos ou mais; um responsável pode administrar a conta, seguindo as regras do Google.
+
+OBSERVAÇÃO
+O jogo original foi mantido dentro de game/index.html. Não mova esse arquivo sem atualizar o caminho do iframe em game.html.
